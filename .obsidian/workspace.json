@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "08f637bbea394568",
+        "id": "c4ec2f3c0fb4de39",
         "type": "tabs",
         "children": [
           {
-            "id": "6c577ada3db7bce3",
+            "id": "729ec759a960e6b7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Notes/Курсовая по программированию.md",
-                "mode": "preview",
+                "file": "04-Study/Главная страница.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Курсовая по программированию"
+              "title": "Главная страница"
             }
           }
         ]
@@ -180,37 +180,44 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "6c577ada3db7bce3",
+  "active": "729ec759a960e6b7",
   "lastOpenFiles": [
-    "Новая папка",
-    "2026-02-02.md",
-    "02-Notes/Курсовая по программированию.md",
-    "02-Notes/Идея.md",
-    "02-Notes/Курсовая.md",
-    "02-Notes/Основы  Obsidian для начинающих.md",
-    "05_Templates/01- Basic/Note.md",
-    "02-Notes/MarkdownСинтаксис.md",
-    "02-Notes/Основы Obsidian для начинающих.md",
+    "04-Study/Концепция приложения КР.md",
+    "04-Study/Главная страница.md",
+    "04-Study/Наброски.md",
+    "PERSISTED.md",
+    "UNIQUE.md",
+    "Организация автовычисления номера читательского билета в SQL..md",
+    "Маска для номера телефона и email.md",
+    "Таблица ЧИТАТЕЛИ SQL.md",
+    "04-Study/12 правил реляционной модели.md",
+    "04-Study/Типы данных языка SQL.md",
+    "04-Study/язык SQL.md",
+    "04-Study/Теория баз данных. SQL.md",
+    "04-Study/реляционная модель данных.md",
+    "04-Study/### Обучение.md",
+    "04-Study/ERD - диаграмма.md",
+    "04-Study/FOREIGN KEY.md",
+    "04-Study/PRIMARY KEY.md",
+    "Теория баз данных. SQL.md",
     "Без названия.canvas",
-    "Система шаблонов Obsidian.md",
-    "Без названия.md",
-    "06-Attachments/Teory_automates_theory.pdf",
-    "05_Templates/04-Ideas",
-    "05_Templates/03-Lerning",
-    "05_Templates/02-Code",
-    "06-Attachments/Sidkhartkha_Rao_Osvoy_samostoyatelno_C_za_21_den.pdf",
-    "06-Attachments/PostgreSQL. Основы языка SQL.pdf",
-    "06-Attachments/NumericSystems.pdf",
-    "06-Attachments/Microsoft .NET. Отладка.pdf",
-    "06-Attachments/Lafore_R_Obektno-orientirovannoe_programmirovanie_v_S__4-e_izdanie_2004.pdf",
-    "06-Attachments/Gerberd_Shild_Polny_spravochnik_po_C.pdf",
-    "06-Attachments/###Images, PDF ....md",
-    "05_Templates/###Шаблоны заметок.md",
-    "04-Archive/###Устаревшие заметки.md",
-    "03-Projets/###Текущие проекты.md",
-    "02-Notes/###Постоянные заметки.md",
-    "01-Daily/###Ежедневные заметки.md",
-    "02-Notes/###Ежедневные заметки.md",
-    "00-Inbox/### Временные мысли.md"
+    "02-Notes/Курсовая по программированию.md",
+    "07-Attachments/Страуструп. Принципы и практика с использованием C++.pdf",
+    "07-Attachments/Петров В.Н. Информационные системы (Учебник для ВУЗов)-2003 (1).pdf",
+    "07-Attachments/Брюс Эккель, Чак Эллисон - Философия С++. Практическое программирование (том 2).djvu",
+    "07-Attachments/Брюс Эккель - Философия С++. Введение в стандартный С++ (том1).djvu",
+    "07-Attachments/Teory_automates_theory.pdf",
+    "07-Attachments/Stiven_Prata_Yazyk_programmirovania_S_Lektsii_i_uprazhnenia.djvu",
+    "07-Attachments/Sidkhartkha_Rao_Osvoy_samostoyatelno_C_za_21_den.pdf",
+    "07-Attachments/Robert_Sedzhvik_Algoritmy_S.djvu",
+    "07-Attachments/PostgreSQL. Основы языка SQL.pdf",
+    "07-Attachments/NumericSystems.pdf",
+    "07-Attachments/###Images, PDF ....md",
+    "06_Templates/01- Basic/Note.md",
+    "06_Templates/###Шаблоны заметок.md",
+    "05-Archive/###Устаревшие заметки.md",
+    "2026-02-02.md",
+    "02-Notes/Идея.md",
+    "02-Notes/Курсовая.md"
   ]
 }
